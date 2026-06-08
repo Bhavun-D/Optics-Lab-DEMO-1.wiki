@@ -7,4 +7,5 @@ Visual Studio Code - Version: 1.123.0
 .NET SDK 9.0.16
 
 
+The project was created using the High Definition Render Pipeline template.
 
