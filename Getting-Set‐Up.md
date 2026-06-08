@@ -6,6 +6,7 @@ Unity 6.4 (6000.4.10f1), with Android Build Support (Open JDK, Android SDK & NDK
 Visual Studio Code - Version: 1.123.0
 .NET SDK 9.0.16
 
-
 The project was created using the High Definition Render Pipeline template.
+
+The project was tested using a Meta Quest 3, hence MetaXRSimulater v201.0.0.25.633 was used for testing.
 
